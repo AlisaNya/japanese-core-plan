@@ -37,3 +37,16 @@
 Не переходи к следующей колоде, пока не будешь уверенно знать текущую.  
 Ядро (01) — это и есть Парето. Оно даёт максимум понимания при минимуме карточек.
  
+## Прямые ссылки на загрузку
+
+Приложение Anki (помощник в изучение / запоминании по карточкам) 
+
+Downloads;
+[Android](https://play.google.com/store/apps/details?id=com.ichi2.anki)
+[Windows](https://anki.ru.uptodown.com/windows/dw)
+ 
+Найти другие колоды анки
+[Anki](https://ankiweb.net/shared/decks)
+
+
+ 
