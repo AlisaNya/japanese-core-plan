@@ -83,5 +83,11 @@ Downloads;  [Android](https://play.google.com/store/apps/details?id=com.ichi2.an
 все другие публичные колоды Anki [Anki-Descs](https://ankiweb.net/shared/decks) 
 образцы заданий JLPT [JLPT](https://www.jlpt.jp/)
 
+## инфо
 
+Официальных списков слов, кандзи и грамматики JLPT с 2010 года не публикуют. Лексика здесь покрывает все записи открытых списков N5, N4 и N3 из [open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks) (MIT), кандзи — все знаки N5, N4 и N3 по [kanji-data](https://github.com/davidluzgouveia/kanji-data) (MIT). Грамматика составлена по обычной программе N5–N3, без машинной сверки с эталоном.
+
+Переводы, чтения кандзи и примеры составлены ИИ и не проверялись носителем. Сомнительное сверяйте с https://jisho.org/ . Ромадзи и русская транскрипция сгенерированы из каны автоматически.
+
+Чего нет в этих текстовых файлах: звука (он есть в колодах Anki, синтезированный) и пробных тестов. Их берите на https://www.jlpt.jp/ (образцы заданий).
 
