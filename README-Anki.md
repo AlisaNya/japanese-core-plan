@@ -34,7 +34,7 @@
 
 
 
-\## Прямые ссылки на загрузку
+## Прямые ссылки на загрузку
 
 
 
@@ -44,15 +44,15 @@
 
 Downloads;
 
-\[Android](https://play.google.com/store/apps/details?id=com.ichi2.anki)
+[Android](https://play.google.com/store/apps/details?id=com.ichi2.anki)
 
-\[Windows](https://anki.ru.uptodown.com/windows/dw)
+[Windows](https://anki.ru.uptodown.com/windows/dw)
 
 &#x20;
 
 Найти другие колоды анки
 
-\[Anki](https://ankiweb.net/shared/decks)
+[Anki](https://ankiweb.net/shared/decks)
 
 
 
